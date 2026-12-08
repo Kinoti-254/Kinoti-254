@@ -62,8 +62,8 @@ One sentence on what it does and who it's for.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
 - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
 - [Security Update Regarding HashiCorp CI Systems](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
-- [State of AI 2026 by OpenRouter](https://openrouter.ai/state-of-ai/2026)
 - [Vega](https://www.nianticspatial.com/blog/vega)
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
 
-*Updated: 2026-12-08 20:36 UTC*
+*Updated: 2026-12-08 20:52 UTC*
 <!-- DAILY_NEWS_END -->
