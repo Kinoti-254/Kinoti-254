@@ -41,6 +41,13 @@ One sentence on what it does and who it's for.
 
 🚧 New projects in progress. Check back soon.
 
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://vercel.app" alt="Kinoti-254's GitHub Stats" height="165" />
+  <img src="https://herokuapp.com" alt="Kinoti-254's Streak" height="165" />
+</p>
+
 ## Connect
 
 <p align="left">
