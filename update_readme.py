@@ -4,14 +4,13 @@ import re
 from datetime import datetime, timezone
 
 def get_top_hn_stories(limit=5):
-    url = "https://firebaseio.com"
-    req = urllib.request.urlopen(url)
+    base_api = "https://firebaseio.com"
+    req = urllib.request.urlopen(f"{base_api}/topstories.json")
     story_ids = json.loads(req.read().decode("utf-8"))[:limit]
     
     stories = []
     for sid in story_ids:
-        item_url = f"https://firebaseio.com{sid}.json"
-        item_req = urllib.request.urlopen(item_url)
+        item_req = urllib.request.urlopen(f"{base_api}/item/{sid}.json")
         item = json.loads(item_req.read().decode("utf-8"))
         title = item.get("title", "No Title")
         link = item.get("url", f"https://ycombinator.com{sid}")
