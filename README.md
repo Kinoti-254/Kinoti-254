@@ -51,3 +51,6 @@ One sentence on what it does and who it's for.
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
   </a>
 </p>
+
+<!-- DAILY_NEWS_START -->
+<!-- DAILY_NEWS_END -->
