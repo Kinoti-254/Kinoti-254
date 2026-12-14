@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text)
-- [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/)
-- [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
-- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
-- [Your Phone Can Spot Undercover Cop Cars for You Using WiFi and Bluetooth](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)
+- [Skydive](https://openai.com/index/meet-skydive/)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+- [Gemini Agent](https://gemini.google/overview/agent/)
+- [MacBook can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
+- [No home](https://ethanmarcotte.com/wrote/no-home/)
 
-*Updated: 2026-12-13 19:40 UTC*
+*Updated: 2026-12-14 21:55 UTC*
 <!-- DAILY_NEWS_END -->
