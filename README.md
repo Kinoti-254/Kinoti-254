@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
-- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
-- [Protect Open Models. Protect Free Speech. Protect American Innovation](https://openintelligence.foundation/protect-open-models/)
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
-- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
+- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+- [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
+- [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
+- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
+- [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
 
-*Updated: 2026-12-16 00:53 UTC*
+*Updated: 2026-12-16 15:44 UTC*
 <!-- DAILY_NEWS_END -->
