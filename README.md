@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Skydive](https://openai.com/index/meet-skydive/)
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
-- [Gemini Agent](https://gemini.google/overview/agent/)
-- [MacBook can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
-- [No home](https://ethanmarcotte.com/wrote/no-home/)
+- [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
+- [Protect Open Models. Protect Free Speech. Protect American Innovation](https://openintelligence.foundation/protect-open-models/)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74)
 
-*Updated: 2026-12-14 21:55 UTC*
+*Updated: 2026-12-16 00:53 UTC*
 <!-- DAILY_NEWS_END -->
