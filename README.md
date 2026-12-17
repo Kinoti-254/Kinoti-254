@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-- [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
-- [Ubiquiti Introduces UniFi Remote and Hardware KVM](https://blog.ui.com/article/introducing-unifi-remote)
-- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-- [Opensky – The best open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://ycombinator.com50927980)
+- [The end of Anna's Archive](https://annas-archive.gl/)
+- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://ycombinator.com50933107)
+- [Own Your Phone](https://www.ownyourphone.org/)
+- [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
 
-*Updated: 2026-12-16 15:44 UTC*
+*Updated: 2026-12-17 11:24 UTC*
 <!-- DAILY_NEWS_END -->
