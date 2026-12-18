@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://ycombinator.com50927980)
-- [The end of Anna's Archive](https://annas-archive.gl/)
-- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://ycombinator.com50933107)
-- [Own Your Phone](https://www.ownyourphone.org/)
-- [2027 is prime year](https://community.wolfram.com/t/2027-is-prime-year/28811)
+- [The Hacker News community in your city](https://meet.hn)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
 
-*Updated: 2026-12-17 11:24 UTC*
+*Updated: 2026-12-18 10:54 UTC*
 <!-- DAILY_NEWS_END -->
