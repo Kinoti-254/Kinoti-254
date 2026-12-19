@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [The Hacker News community in your city](https://meet.hn)
-- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
-- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake)
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+- [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
-*Updated: 2026-12-18 10:54 UTC*
+*Updated: 2026-12-19 10:25 UTC*
 <!-- DAILY_NEWS_END -->
