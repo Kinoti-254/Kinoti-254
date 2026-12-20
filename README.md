@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-- [The Missing IBM Slides](https://mylesmarino.com/posts/ibm)
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+- [The reconstructed Simula 1986 standard is now available](https://ycombinator.com50929628)
+- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://ycombinator.com50968353)
+- [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)
 
-*Updated: 2026-12-19 10:25 UTC*
+*Updated: 2026-12-20 10:32 UTC*
 <!-- DAILY_NEWS_END -->
