@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
-- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
-- [The reconstructed Simula 1986 standard is now available](https://ycombinator.com50929628)
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://ycombinator.com50968353)
-- [Show HN: Supergif – Rethinking GIF compression 38 years later](https://github.com/jordanful/supergif)
+- [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739)
+- [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
+- [ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)
+- [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
 
-*Updated: 2026-12-20 10:32 UTC*
+*Updated: 2026-12-21 12:32 UTC*
 <!-- DAILY_NEWS_END -->
