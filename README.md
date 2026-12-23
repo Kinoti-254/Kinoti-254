@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
-- ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://ycombinator.com51004044)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
-- [Ask HN: Where did you move to from Claude Code](https://ycombinator.com51002896)
+- [Tell HN: Claude Is Stopping My Everything](https://ycombinator.com51019938)
+- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- [Tell HN: Upvote interesting stories on /newest](https://ycombinator.com51008888)
+- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
+- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://ycombinator.com51020354)
 
-*Updated: 2026-12-22 12:21 UTC*
+*Updated: 2026-12-23 11:57 UTC*
 <!-- DAILY_NEWS_END -->
