@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Tell HN: Claude Is Stopping My Everything](https://ycombinator.com51019938)
-- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
-- [Tell HN: Upvote interesting stories on /newest](https://ycombinator.com51008888)
-- [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
-- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://ycombinator.com51020354)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
+- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+- [Shellvetica](https://eieio.games/shellvetica/)
 
-*Updated: 2026-12-23 11:57 UTC*
+*Updated: 2026-12-24 12:03 UTC*
 <!-- DAILY_NEWS_END -->
