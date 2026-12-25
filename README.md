@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
-- [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall)
-- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
-- [Shellvetica](https://eieio.games/shellvetica/)
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
+- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+- [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 
-*Updated: 2026-12-24 12:03 UTC*
+*Updated: 2026-12-25 11:54 UTC*
 <!-- DAILY_NEWS_END -->
