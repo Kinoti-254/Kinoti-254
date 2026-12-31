@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://ycombinator.com51090202)
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
-- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
-- [Ask HN: Best short but information dense books?](https://ycombinator.com51109767)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [Tell HN: Happy New Year](https://ycombinator.com51130763)
+- [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
+- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
 
-*Updated: 2026-12-30 12:29 UTC*
+*Updated: 2026-12-31 12:51 UTC*
 <!-- DAILY_NEWS_END -->
