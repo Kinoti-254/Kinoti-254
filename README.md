@@ -59,11 +59,11 @@ One sentence on what it does and who it's for.
 
 <!-- DAILY_NEWS_START -->
 ### 📰 Daily Top Tech Stories
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- [Tell HN: Happy New Year](https://ycombinator.com51130763)
-- [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
-- [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-- [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/)
+- [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)
+- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
 
-*Updated: 2026-12-31 12:51 UTC*
+*Updated: 2027-01-01 13:21 UTC*
 <!-- DAILY_NEWS_END -->
